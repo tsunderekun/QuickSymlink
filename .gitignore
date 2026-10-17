@@ -1,0 +1,24 @@
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build directories & objects
+build/
+bin/
+obj/
+*.o
+*.obj
+*.a
+*.lib
+
+# IDE & editors
+.vscode/
+.idea/
+*.user
+*.suo
+CMakeSettings.json
+
+# Local files
+rynet-core.exe
